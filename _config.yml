@@ -30,6 +30,7 @@ github_username:  islamukheef
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 
 # Let Prism (loaded in the layout) handle code highlighting instead of Rouge,
 # so fenced blocks emit plain <code class="language-xxx"> for Prism to color.

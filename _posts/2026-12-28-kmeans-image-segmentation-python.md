@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Implementing K-Means Clustering from Scratch in Python for Image Segmentation"
-date:   2026-12-21
+date:   2026-12-28
 categories: [machine-learning, python]
 tags: [machine-learning, k-means, clustering, image-segmentation, computer-vision, unsupervised-learning, python, numpy]
 summary: Build K-Means clustering from scratch in Python with NumPy, then use it to segment an aerial image by colour and compare k = 3 with k = 8.
